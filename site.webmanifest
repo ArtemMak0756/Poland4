@@ -1,0 +1,18 @@
+{
+"name": "Lorvenattoria - Świat gier na jeden klik",
+  "short_name": "Lorvenattoria - A ",
+"description": "Witamy na platformie Lorvenattoria – tutaj znajdziesz najlepsze recenzje gier mobilnych. Szczegółowe opisy, zalety i wady, prawdziwe opinie graczy oraz galerie obrazów pomogą Ci szybko wybrać najbardziej ekscytujące gry dla siebie.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "hu",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
